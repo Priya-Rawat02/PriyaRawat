@@ -1,7 +1,7 @@
 
 # 👋 Hi, I'm Priya Rawat
 
-### 💻 Aspiring Data Analyst | Python | SQL | Excel
+### 💻 Aspiring Data Analyst | excel |powerBi | SQL | Python
 
 Welcome to my GitHub Profile! 🚀
 
